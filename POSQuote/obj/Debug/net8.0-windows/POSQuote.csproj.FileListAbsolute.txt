@@ -1,0 +1,17 @@
+F:\Classwork\POSQuote\bin\Debug\net8.0-windows\POSQuote.exe
+F:\Classwork\POSQuote\bin\Debug\net8.0-windows\POSQuote.deps.json
+F:\Classwork\POSQuote\bin\Debug\net8.0-windows\POSQuote.runtimeconfig.json
+F:\Classwork\POSQuote\bin\Debug\net8.0-windows\POSQuote.dll
+F:\Classwork\POSQuote\bin\Debug\net8.0-windows\POSQuote.pdb
+F:\Classwork\POSQuote\obj\Debug\net8.0-windows\POSQuote.frmMain.resources
+F:\Classwork\POSQuote\obj\Debug\net8.0-windows\POSQuote.csproj.GenerateResource.cache
+F:\Classwork\POSQuote\obj\Debug\net8.0-windows\POSQuote.GeneratedMSBuildEditorConfig.editorconfig
+F:\Classwork\POSQuote\obj\Debug\net8.0-windows\POSQuote.AssemblyInfoInputs.cache
+F:\Classwork\POSQuote\obj\Debug\net8.0-windows\POSQuote.AssemblyInfo.cs
+F:\Classwork\POSQuote\obj\Debug\net8.0-windows\POSQuote.csproj.CoreCompileInputs.cache
+F:\Classwork\POSQuote\obj\Debug\net8.0-windows\POSQuote.dll
+F:\Classwork\POSQuote\obj\Debug\net8.0-windows\refint\POSQuote.dll
+F:\Classwork\POSQuote\obj\Debug\net8.0-windows\POSQuote.pdb
+F:\Classwork\POSQuote\obj\Debug\net8.0-windows\POSQuote.genruntimeconfig.cache
+F:\Classwork\POSQuote\obj\Debug\net8.0-windows\ref\POSQuote.dll
+F:\Classwork\POSQuote\obj\Debug\net8.0-windows\POSQuote.Report.resources
